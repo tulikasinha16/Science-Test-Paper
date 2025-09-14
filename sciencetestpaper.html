@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bihar Board Class 10th Science - 50+ Important MCQs | Edural Classes</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .question-container {
+            border-left: 4px solid #e5e7eb; /* gray-200 */
+            transition: border-color 0.3s;
+        }
+        /* Style for the options */
+        .option-label {
+            display: block;
+            padding: 8px 12px;
+            border-radius: 6px;
+            border: 1px solid #d1d5db; /* gray-300 */
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+        }
+        .option-label:hover {
+            background-color: #f3f4f6; /* gray-100 */
+            border-color: #4f46e5;
+        }
+        /* Style for when a radio button is checked */
+        input[type="radio"]:checked + .option-label {
+            background-color: #e0e7ff; /* indigo-100 */
+            border-color: #4f46e5; /* indigo-600 */
+            font-weight: 600;
+        }
+        /* Hide the actual radio button */
+        input[type="radio"] {
+            display: none;
+        }
+
+        /* Styles after submission */
+        .correct {
+             background-color: #dcfce7 !important; /* green-100 */
+             border-color: #22c55e !important; /* green-500 */
+        }
+        .incorrect {
+            background-color: #fee2e2 !important; /* red-100 */
+            border-color: #ef4444 !important; /* red-500 */
+        }
+
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-indigo-600">Edural Classes</h1>
+            <span class="text-gray-700 font-semibold">Class 10th Science MCQs</span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 sm:px-6 py-8">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900">Bihar Board Class 10th Science Practice MCQs</h2>
+            <p class="mt-2 text-gray-600">Select your answer for each question and click submit to see your score.</p>
+        </div>
+
+        <!-- Results Section (hidden initially) -->
+        <div id="results-container" class="hidden bg-indigo-100 border-l-4 border-indigo-500 text-indigo-700 p-6 rounded-lg shadow-md mb-8 text-center">
+            <h3 class="text-2xl font-bold">Quiz Results</h3>
+            <p class="text-lg mt-2">You Scored: <strong id="score" class="text-3xl">0</strong> out of <strong id="total-questions" class="text-3xl">51</strong></p>
+            <p class="mt-1">Questions Attempted: <strong id="attempted">0</strong></p>
+        </div>
+
+        <!-- Questions Section -->
+        <div id="quiz-container" class="bg-white p-6 sm:p-8 rounded-xl shadow-lg">
+
+            <!-- Physics Questions -->
+            <section id="physics">
+                <h3 class="text-2xl font-bold text-indigo-700 border-b-2 border-indigo-200 pb-2 mb-6">Physics (भौतिकी)</h3>
+                <div class="space-y-6">
+                    <!-- Question 1 -->
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C">
+                        <p class="font-semibold text-gray-800 mb-3">1. What is the S.I. unit of electric current?</p>
+                        <div class="options space-y-2">
+                            <div><input type="radio" name="q1" id="q1a" value="A"><label for="q1a" class="option-label">A) Volt</label></div>
+                            <div><input type="radio" name="q1" id="q1b" value="B"><label for="q1b" class="option-label">B) Ohm</label></div>
+                            <div><input type="radio" name="q1" id="q1c" value="C"><label for="q1c" class="option-label">C) Ampere</label></div>
+                            <div><input type="radio" name="q1" id="q1d" value="D"><label for="q1d" class="option-label">D) Watt</label></div>
+                        </div>
+                    </div>
+                    <!-- Question 2 -->
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C">
+                        <p class="font-semibold text-gray-800 mb-3">2. According to the laws of reflection of light:</p>
+                        <div class="options space-y-2">
+                            <div><input type="radio" name="q2" id="q2a" value="A"><label for="q2a" class="option-label">A) Angle of incidence is greater than angle of reflection</label></div>
+                            <div><input type="radio" name="q2" id="q2b" value="B"><label for="q2b" class="option-label">B) Angle of incidence is less than angle of reflection</label></div>
+                            <div><input type="radio" name="q2" id="q2c" value="C"><label for="q2c" class="option-label">C) Angle of incidence is equal to angle of reflection</label></div>
+                            <div><input type="radio" name="q2" id="q2d" value="D"><label for="q2d" class="option-label">D) There is no relation between the angles</label></div>
+                        </div>
+                    </div>
+                    <!-- ... All other questions converted to this format ... -->
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">3. The sky appears blue on a clear day due to which phenomenon?</p><div class="options space-y-2"><div><input type="radio" name="q3" id="q3a" value="A"><label for="q3a" class="option-label">A) Reflection of light</label></div><div><input type="radio" name="q3" id="q3b" value="B"><label for="q3b" class="option-label">B) Refraction of light</label></div><div><input type="radio" name="q3" id="q3c" value="C"><label for="q3c" class="option-label">C) Scattering of light</label></div><div><input type="radio" name="q3" id="q3d" value="D"><label for="q3d" class="option-label">D) Dispersion of light</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="A"><p class="font-semibold text-gray-800 mb-3">4. 1 Dioptre is the power of a lens with a focal length of:</p><div class="options space-y-2"><div><input type="radio" name="q4" id="q4a" value="A"><label for="q4a" class="option-label">A) 1 meter</label></div><div><input type="radio" name="q4" id="q4b" value="B"><label for="q4b" class="option-label">B) 1 centimeter</label></div><div><input type="radio" name="q4" id="q4c" value="C"><label for="q4c" class="option-label">C) 10 meters</label></div><div><input type="radio" name="q4" id="q4d" value="D"><label for="q4d" class="option-label">D) 100 centimeters</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">5. In Fleming's Left-Hand Rule, the thumb points in the direction of:</p><div class="options space-y-2"><div><input type="radio" name="q5" id="q5a" value="A"><label for="q5a" class="option-label">A) Current</label></div><div><input type="radio" name="q5" id="q5b" value="B"><label for="q5b" class="option-label">B) Magnetic Field</label></div><div><input type="radio" name="q5" id="q5c" value="C"><label for="q5c" class="option-label">C) Force</label></div><div><input type="radio" name="q5" id="q5d" value="D"><label for="q5d" class="option-label">D) Resistance</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">6. Which type of mirror is used as a rear-view mirror in vehicles?</p><div class="options space-y-2"><div><input type="radio" name="q6" id="q6a" value="A"><label for="q6a" class="option-label">A) Concave mirror</label></div><div><input type="radio" name="q6" id="q6b" value="B"><label for="q6b" class="option-label">B) Convex mirror</label></div><div><input type="radio" name="q6" id="q6c" value="C"><label for="q6c" class="option-label">C) Plane mirror</label></div><div><input type="radio" name="q6" id="q6d" value="D"><label for="q6d" class="option-label">D) Cylindrical mirror</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">7. The relationship V=IR represents which law?</p><div class="options space-y-2"><div><input type="radio" name="q7" id="q7a" value="A"><label for="q7a" class="option-label">A) Newton's Law</label></div><div><input type="radio" name="q7" id="q7b" value="B"><label for="q7b" class="option-label">B) Faraday's Law</label></div><div><input type="radio" name="q7" id="q7c" value="C"><label for="q7c" class="option-label">C) Ohm's Law</label></div><div><input type="radio" name="q7" id="q7d" value="D"><label for="q7d" class="option-label">D) Coulomb's Law</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">8. An electric generator converts:</p><div class="options space-y-2"><div><input type="radio" name="q8" id="q8a" value="A"><label for="q8a" class="option-label">A) Electrical energy to mechanical energy</label></div><div><input type="radio" name="q8" id="q8b" value="B"><label for="q8b" class="option-label">B) Mechanical energy to electrical energy</label></div><div><input type="radio" name="q8" id="q8c" value="C"><label for="q8c" class="option-label">C) Heat energy to electrical energy</label></div><div><input type="radio" name="q8" id="q8d" value="D"><label for="q8d" class="option-label">D) Chemical energy to mechanical energy</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">9. Myopia (near-sightedness) can be corrected using a:</p><div class="options space-y-2"><div><input type="radio" name="q9" id="q9a" value="A"><label for="q9a" class="option-label">A) Convex lens</label></div><div><input type="radio" name="q9" id="q9b" value="B"><label for="q9b" class="option-label">B) Concave lens</label></div><div><input type="radio" name="q9" id="q9c" value="C"><label for="q9c" class="option-label">C) Plane mirror</label></div><div><input type="radio" name="q9" id="q9d" value="D"><label for="q9d" class="option-label">D) Bifocal lens</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">10. A coil of many circular turns of insulated copper wire wrapped in the shape of a cylinder is called a:</p><div class="options space-y-2"><div><input type="radio" name="q10" id="q10a" value="A"><label for="q10a" class="option-label">A) Resistor</label></div><div><input type="radio" name="q10" id="q10b" value="B"><label for="q10b" class="option-label">B) Bar magnet</label></div><div><input type="radio" name="q10" id="q10c" value="C"><label for="q10c" class="option-label">C) Solenoid</label></div><div><input type="radio" name="q10" id="q10d" value="D"><label for="q10d" class="option-label">D) Galvanometer</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="A"><p class="font-semibold text-gray-800 mb-3">11. Which type of image can be obtained on a screen?</p><div class="options space-y-2"><div><input type="radio" name="q11" id="q11a" value="A"><label for="q11a" class="option-label">A) Real image</label></div><div><input type="radio" name="q11" id="q11b" value="B"><label for="q11b" class="option-label">B) Virtual image</label></div><div><input type="radio" name="q11" id="q11c" value="C"><label for="q11c" class="option-label">C) Both A and B</label></div><div><input type="radio" name="q11" id="q11d" value="D"><label for="q11d" class="option-label">D) Neither A nor B</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">12. Danger signals are red because red light:</p><div class="options space-y-2"><div><input type="radio" name="q12" id="q12a" value="A"><label for="q12a" class="option-label">A) Is scattered the most</label></div><div><input type="radio" name="q12" id="q12b" value="B"><label for="q12b" class="option-label">B) Is scattered the least</label></div><div><input type="radio" name="q12" id="q12c" value="C"><label for="q12c" class="option-label">C) Has the shortest wavelength</label></div><div><input type="radio" name="q12" id="q12d" value="D"><label for="q12d" class="option-label">D) Is absorbed by fog</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">13. The SI unit of electrical resistivity is:</p><div class="options space-y-2"><div><input type="radio" name="q13" id="q13a" value="A"><label for="q13a" class="option-label">A) Ohm</label></div><div><input type="radio" name="q13" id="q13b" value="B"><label for="q13b" class="option-label">B) Ampere</label></div><div><input type="radio" name="q13" id="q13c" value="C"><label for="q13c" class="option-label">C) Ohm-meter</label></div><div><input type="radio" name="q13" id="q13d" value="D"><label for="q13d" class="option-label">D) Volt</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">14. What is the primary function of an earth wire?</p><div class="options space-y-2"><div><input type="radio" name="q14" id="q14a" value="A"><label for="q14a" class="option-label">A) To complete the circuit</label></div><div><input type="radio" name="q14" id="q14b" value="B"><label for="q14b" class="option-label">B) To prevent overloading</label></div><div><input type="radio" name="q14" id="q14c" value="C"><label for="q14c" class="option-label">C) For safety, to prevent electric shocks</label></div><div><input type="radio" name="q14" id="q14d" value="D"><label for="q14d" class="option-label">D) To increase the voltage</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">15. The splitting of white light into its constituent colors is known as:</p><div class="options space-y-2"><div><input type="radio" name="q15" id="q15a" value="A"><label for="q15a" class="option-label">A) Reflection</label></div><div><input type="radio" name="q15" id="q15b" value="B"><label for="q15b" class="option-label">B) Refraction</label></div><div><input type="radio" name="q15" id="q15c" value="C"><label for="q15c" class="option-label">C) Dispersion</label></div><div><input type="radio" name="q15" id="q15d" value="D"><label for="q15d" class="option-label">D) Scattering</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">16. Which of the following is true about magnetic field lines?</p><div class="options space-y-2"><div><input type="radio" name="q16" id="q16a" value="A"><label for="q16a" class="option-label">A) They start from the South pole</label></div><div><input type="radio" name="q16" id="q16b" value="B"><label for="q16b" class="option-label">B) They intersect each other at right angles</label></div><div><input type="radio" name="q16" id="q16c" value="C"><label for="q16c" class="option-label">C) They are closest together where the field is strongest</label></div><div><input type="radio" name="q16" id="q16d" value="D"><label for="q16d" class="option-label">D) They are open loops</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">17. A good source of energy should have a:</p><div class="options space-y-2"><div><input type="radio" name="q17" id="q17a" value="A"><label for="q17a" class="option-label">A) Low calorific value</label></div><div><input type="radio" name="q17" id="q17b" value="B"><label for="q17b" class="option-label">B) High ignition temperature</label></div><div><input type="radio" name="q17" id="q17c" value="C"><label for="q17c" class="option-label">C) High calorific value</label></div><div><input type="radio" name="q17" id="q17d" value="D"><label for="q17d" class="option-label">D) High moisture content</label></div></div></div>
+                </div>
+            </section>
+
+            <!-- Chemistry Questions -->
+            <section id="chemistry" class="mt-12">
+                 <h3 class="text-2xl font-bold text-teal-700 border-b-2 border-teal-200 pb-2 mb-6">Chemistry (रसायन शास्त्र)</h3>
+                 <div class="space-y-6">
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="D"><p class="font-semibold text-gray-800 mb-3">18. What is the chemical formula of bleaching powder?</p><div class="options space-y-2"><div><input type="radio" name="q18" id="q18a" value="A"><label for="q18a" class="option-label">A) CaCl₂</label></div><div><input type="radio" name="q18" id="q18b" value="B"><label for="q18b" class="option-label">B) CaOCl</label></div><div><input type="radio" name="q18" id="q18c" value="C"><label for="q18c" class="option-label">C) Ca(OH)₂</label></div><div><input type="radio" name="q18" id="q18d" value="D"><label for="q18d" class="option-label">D) CaOCl₂</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">19. Curd should not be kept in copper vessels because the acid in curd reacts to form:</p><div class="options space-y-2"><div><input type="radio" name="q19" id="q19a" value="A"><label for="q19a" class="option-label">A) Sweet compounds</label></div><div><input type="radio" name="q19" id="q19b" value="B"><label for="q19b" class="option-label">B) Neutral salts</label></div><div><input type="radio" name="q19" id="q19c" value="C"><label for="q19c" class="option-label">C) Toxic compounds</label></div><div><input type="radio" name="q19" id="q19d" value="D"><label for="q19d" class="option-label">D) Basic compounds</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">20. The reaction between an acid and a base is called:</p><div class="options space-y-2"><div><input type="radio" name="q20" id="q20a" value="A"><label for="q20a" class="option-label">A) Oxidation</label></div><div><input type="radio" name="q20" id="q20b" value="B"><label for="q20b" class="option-label">B) Reduction</label></div><div><input type="radio" name="q20" id="q20c" value="C"><label for="q20c" class="option-label">C) Neutralisation</label></div><div><input type="radio" name="q20" id="q20d" value="D"><label for="q20d" class="option-label">D) Decomposition</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">21. What is the pH of pure water?</p><div class="options space-y-2"><div><input type="radio" name="q21" id="q21a" value="A"><label for="q21a" class="option-label">A) 0</label></div><div><input type="radio" name="q21" id="q21b" value="B"><label for="q21b" class="option-label">B) 7</label></div><div><input type="radio" name="q21" id="q21c" value="C"><label for="q21c" class="option-label">C) 14</label></div><div><input type="radio" name="q21" id="q21d" value="D"><label for="q21d" class="option-label">D) 5.5</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="D"><p class="font-semibold text-gray-800 mb-3">22. Which of the following non-metals is lustrous?</p><div class="options space-y-2"><div><input type="radio" name="q22" id="q22a" value="A"><label for="q22a" class="option-label">A) Sulphur</label></div><div><input type="radio" name="q22" id="q22b" value="B"><label for="q22b" class="option-label">B) Oxygen</label></div><div><input type="radio" name="q22" id="q22c" value="C"><label for="q22c" class="option-label">C) Nitrogen</label></div><div><input type="radio" name="q22" id="q22d" value="D"><label for="q22d" class="option-label">D) Iodine</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">23. The functional group present in alcohols is:</p><div class="options space-y-2"><div><input type="radio" name="q23" id="q23a" value="A"><label for="q23a" class="option-label">A) -CHO</label></div><div><input type="radio" name="q23" id="q23b" value="B"><label for="q23b" class="option-label">B) -COOH</label></div><div><input type="radio" name="q23" id="q23c" value="C"><label for="q23c" class="option-label">C) -OH</label></div><div><input type="radio" name="q23" id="q23d" value="D"><label for="q23d" class="option-label">D) >C=O</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">24. Hydrocarbons containing only single bonds between carbon atoms are called:</p><div class="options space-y-2"><div><input type="radio" name="q24" id="q24a" value="A"><label for="q24a" class="option-label">A) Alkenes</label></div><div><input type="radio" name="q24" id="q24b" value="B"><label for="q24b" class="option-label">B) Alkynes</label></div><div><input type="radio" name="q24" id="q24c" value="C"><label for="q24c" class="option-label">C) Saturated hydrocarbons</label></div><div><input type="radio" name="q24" id="q24d" value="D"><label for="q24d" class="option-label">D) Unsaturated hydrocarbons</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">25. The oxidation of fats and oils when exposed to air is known as:</p><div class="options space-y-2"><div><input type="radio" name="q25" id="q25a" value="A"><label for="q25a" class="option-label">A) Corrosion</label></div><div><input type="radio" name="q25" id="q25b" value="B"><label for="q25b" class="option-label">B) Rancidity</label></div><div><input type="radio" name="q25" id="q25c" value="C"><label for="q25c" class="option-label">C) Fermentation</label></div><div><input type="radio" name="q25" id="q25d" value="D"><label for="q25d" class="option-label">D) Reduction</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">26. The chemical name of baking soda is:</p><div class="options space-y-2"><div><input type="radio" name="q26" id="q26a" value="A"><label for="q26a" class="option-label">A) Sodium Carbonate</label></div><div><input type="radio" name="q26" id="q26b" value="B"><label for="q26b" class="option-label">B) Sodium Chloride</label></div><div><input type="radio" name="q26" id="q26c" value="C"><label for="q26c" class="option-label">C) Sodium Bicarbonate</label></div><div><input type="radio" name="q26" id="q26d" value="D"><label for="q26d" class="option-label">D) Calcium Carbonate</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">27. Tooth decay starts when the pH of the mouth is:</p><div class="options space-y-2"><div><input type="radio" name="q27" id="q27a" value="A"><label for="q27a" class="option-label">A) Higher than 7</label></div><div><input type="radio" name="q27" id="q27b" value="B"><label for="q27b" class="option-label">B) Equal to 7</label></div><div><input type="radio" name="q27" id="q27c" value="C"><label for="q27c" class="option-label">C) Lower than 5.5</label></div><div><input type="radio" name="q27" id="q27d" value="D"><label for="q27d" class="option-label">D) Higher than 8</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">28. Brass is an alloy of:</p><div class="options space-y-2"><div><input type="radio" name="q28" id="q28a" value="A"><label for="q28a" class="option-label">A) Copper and Tin</label></div><div><input type="radio" name="q28" id="q28b" value="B"><label for="q28b" class="option-label">B) Copper and Zinc</label></div><div><input type="radio" name="q28" id="q28c" value="C"><label for="q28c" class="option-label">C) Zinc and Lead</label></div><div><input type="radio" name="q28" id="q28d" value="D"><label for="q28d" class="option-label">D) Iron and Carbon</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">29. The process of coating iron with zinc is called:</p><div class="options space-y-2"><div><input type="radio" name="q29" id="q29a" value="A"><label for="q29a" class="option-label">A) Electroplating</label></div><div><input type="radio" name="q29" id="q29b" value="B"><label for="q29b" class="option-label">B) Annealing</label></div><div><input type="radio" name="q29" id="q29c" value="C"><label for="q29c" class="option-label">C) Galvanization</label></div><div><input type="radio" name="q29" id="q29d" value="D"><label for="q29d" class="option-label">D) Smelting</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">30. The balanced equation for Fe + H₂O → Fe₃O₄ + H₂ is:</p><div class="options space-y-2"><div><input type="radio" name="q30" id="q30a" value="A"><label for="q30a" class="option-label">A) Fe + 4H₂O → Fe₃O₄ + 4H₂</label></div><div><input type="radio" name="q30" id="q30b" value="B"><label for="q30b" class="option-label">B) 3Fe + 4H₂O → Fe₃O₄ + 4H₂</label></div><div><input type="radio" name="q30" id="q30c" value="C"><label for="q30c" class="option-label">C) 2Fe + 3H₂O → Fe₃O₄ + 3H₂</label></div><div><input type="radio" name="q30" id="q30d" value="D"><label for="q30d" class="option-label">D) 3Fe + H₂O → Fe₃O₄ + H₂</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">31. A reaction that releases heat is known as:</p><div class="options space-y-2"><div><input type="radio" name="q31" id="q31a" value="A"><label for="q31a" class="option-label">A) Endothermic</label></div><div><input type="radio" name="q31" id="q31b" value="B"><label for="q31b" class="option-label">B) Exothermic</label></div><div><input type="radio" name="q31" id="q31c" value="C"><label for="q31c" class="option-label">C) Reversible</label></div><div><input type="radio" name="q31" id="q31d" value="D"><label for="q31d" class="option-label">D) Combination</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="D"><p class="font-semibold text-gray-800 mb-3">32. How many valence electrons does a carbon atom have?</p><div class="options space-y-2"><div><input type="radio" name="q32" id="q32a" value="A"><label for="q32a" class="option-label">A) 1</label></div><div><input type="radio" name="q32" id="q32b" value="B"><label for="q32b" class="option-label">B) 2</label></div><div><input type="radio" name="q32" id="q32c" value="C"><label for="q32c" class="option-label">C) 3</label></div><div><input type="radio" name="q32" id="q32d" value="D"><label for="q32d" class="option-label">D) 4</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">33. The Modern Periodic Law is based on:</p><div class="options space-y-2"><div><input type="radio" name="q33" id="q33a" value="A"><label for="q33a" class="option-label">A) Atomic mass</label></div><div><input type="radio" name="q33" id="q33b" value="B"><label for="q33b" class="option-label">B) Atomic number</label></div><div><input type="radio" name="q33" id="q33c" value="C"><label for="q33c" class="option-label">C) Mass number</label></div><div><input type="radio" name="q33" id="q33d" value="D"><label for="q33d" class="option-label">D) Number of neutrons</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">34. Soaps are sodium or potassium salts of long-chain:</p><div class="options space-y-2"><div><input type="radio" name="q34" id="q34a" value="A"><label for="q34a" class="option-label">A) Alcohols</label></div><div><input type="radio" name="q34" id="q34b" value="B"><label for="q34b" class="option-label">B) Aldehydes</label></div><div><input type="radio" name="q34" id="q34c" value="C"><label for="q34c" class="option-label">C) Carboxylic acids</label></div><div><input type="radio" name="q34" id="q34d" value="D"><label for="q34d" class="option-label">D) Esters</label></div></div></div>
+                </div>
+            </section>
+            
+            <!-- Biology Questions -->
+            <section id="biology" class="mt-12">
+                <h3 class="text-2xl font-bold text-green-700 border-b-2 border-green-200 pb-2 mb-6">Biology (जीव विज्ञान)</h3>
+                <div class="space-y-6">
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">35. Which is the largest gland in the human body?</p><div class="options space-y-2"><div><input type="radio" name="q35" id="q35a" value="A"><label for="q35a" class="option-label">A) Pancreas</label></div><div><input type="radio" name="q35" id="q35b" value="B"><label for="q35b" class="option-label">B) Liver</label></div><div><input type="radio" name="q35" id="q35c" value="C"><label for="q35c" class="option-label">C) Salivary gland</label></div><div><input type="radio" name="q35" id="q35d" value="D"><label for="q35d" class="option-label">D) Pituitary gland</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">36. The acid present in our stomach is:</p><div class="options space-y-2"><div><input type="radio" name="q36" id="q36a" value="A"><label for="q36a" class="option-label">A) Sulphuric acid</label></div><div><input type="radio" name="q36" id="q36b" value="B"><label for="q36b" class="option-label">B) Acetic acid</label></div><div><input type="radio" name="q36" id="q36c" value="C"><label for="q36c" class="option-label">C) Hydrochloric acid</label></div><div><input type="radio" name="q36" id="q36d" value="D"><label for="q36d" class="option-label">D) Nitric acid</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">37. Organisms that prepare their own food are called:</p><div class="options space-y-2"><div><input type="radio" name="q37" id="q37a" value="A"><label for="q37a" class="option-label">A) Heterotrophs</label></div><div><input type="radio" name="q37" id="q37b" value="B"><label for="q37b" class="option-label">B) Autotrophs</label></div><div><input type="radio" name="q37" id="q37c" value="C"><label for="q37c" class="option-label">C) Saprophytes</label></div><div><input type="radio" name="q37" id="q37d" value="D"><label for="q37d" class="option-label">D) Parasites</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">38. The respiratory pigment in human blood is:</p><div class="options space-y-2"><div><input type="radio" name="q38" id="q38a" value="A"><label for="q38a" class="option-label">A) Melanin</label></div><div><input type="radio" name="q38" id="q38b" value="B"><label for="q38b" class="option-label">B) Haemoglobin</label></div><div><input type="radio" name="q38" id="q38c" value="C"><label for="q38c" class="option-label">C) Chlorophyll</label></div><div><input type="radio" name="q38" id="q38d" value="D"><label for="q38d" class="option-label">D) Keratin</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">39. Which component of blood helps in fighting diseases?</p><div class="options space-y-2"><div><input type="radio" name="q39" id="q39a" value="A"><label for="q39a" class="option-label">A) Red blood cells</label></div><div><input type="radio" name="q39" id="q39b" value="B"><label for="q39b" class="option-label">B) White blood cells</label></div><div><input type="radio" name="q39" id="q39c" value="C"><label for="q39c" class="option-label">C) Platelets</label></div><div><input type="radio" name="q39" id="q39d" value="D"><label for="q39d" class="option-label">D) Plasma</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">40. The functional unit of the kidney is the:</p><div class="options space-y-2"><div><input type="radio" name="q40" id="q40a" value="A"><label for="q40a" class="option-label">A) Neuron</label></div><div><input type="radio" name="q40" id="q40b" value="B"><label for="q40b" class="option-label">B) Alveoli</label></div><div><input type="radio" name="q40" id="q40c" value="C"><label for="q40c" class="option-label">C) Nephron</label></div><div><input type="radio" name="q40" id="q40d" value="D"><label for="q40d" class="option-label">D) Villus</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">41. Which plant hormone promotes cell elongation and growth?</p><div class="options space-y-2"><div><input type="radio" name="q41" id="q41a" value="A"><label for="q41a" class="option-label">A) Cytokinin</label></div><div><input type="radio" name="q41" id="q41b" value="B"><label for="q41b" class="option-label">B) Gibberellin</label></div><div><input type="radio" name="q41" id="q41c" value="C"><label for="q41c" class="option-label">C) Auxin</label></div><div><input type="radio" name="q41" id="q41d" value="D"><label for="q41d" class="option-label">D) Abscisic acid</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">42. The transfer of pollen from anther to stigma is called:</p><div class="options space-y-2"><div><input type="radio" name="q42" id="q42a" value="A"><label for="q42a" class="option-label">A) Fertilization</label></div><div><input type="radio" name="q42" id="q42b" value="B"><label for="q42b" class="option-label">B) Pollination</label></div><div><input type="radio" name="q42" id="q42c" value="C"><label for="q42c" class="option-label">C) Germination</label></div><div><input type="radio" name="q42" id="q42d" value="D"><label for="q42d" class="option-label">D) Transpiration</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">43. DNA stands for:</p><div class="options space-y-2"><div><input type="radio" name="q43" id="q43a" value="A"><label for="q43a" class="option-label">A) Diribonucleic Acid</label></div><div><input type="radio" name="q43" id="q43b" value="B"><label for="q43b" class="option-label">B) Deoxyribonucleic Acid</label></div><div><input type="radio" name="q43" id="q43c" value="C"><label for="q43c" class="option-label">C) Deoxyribo Nuclear Acid</label></div><div><input type="radio" name="q43" id="q43d" value="D"><label for="q43d" class="option-label">D) Diribo Nuclear Acid</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">44. The living organisms in an ecosystem are its:</p><div class="options space-y-2"><div><input type="radio" name="q44" id="q44a" value="A"><label for="q44a" class="option-label">A) Abiotic components</label></div><div><input type="radio" name="q44" id="q44b" value="B"><label for="q44b" class="option-label">B) Biotic components</label></div><div><input type="radio" name="q44" id="q44c" value="C"><label for="q44c" class="option-label">C) Climatic factors</label></div><div><input type="radio" name="q44" id="q44d" value="D"><label for="q44d" class="option-label">D) Topographic factors</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">45. Which glands secrete hormones directly into the bloodstream?</p><div class="options space-y-2"><div><input type="radio" name="q45" id="q45a" value="A"><label for="q45a" class="option-label">A) Salivary glands</label></div><div><input type="radio" name="q45" id="q45b" value="B"><label for="q45b" class="option-label">B) Exocrine glands</label></div><div><input type="radio" name="q45" id="q45c" value="C"><label for="q45c" class="option-label">C) Endocrine glands</label></div><div><input type="radio" name="q45" id="q45d" value="D"><label for="q45d" class="option-label">D) Digestive glands</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="D"><p class="font-semibold text-gray-800 mb-3">46. Which of the following is a sexually transmitted disease caused by bacteria?</p><div class="options space-y-2"><div><input type="radio" name="q46" id="q46a" value="A"><label for="q46a" class="option-label">A) AIDS</label></div><div><input type="radio" name="q46" id="q46b" value="B"><label for="q46b" class="option-label">B) Warts</label></div><div><input type="radio" name="q46" id="q46c" value="C"><label for="q46c" class="option-label">C) Hepatitis-B</label></div><div><input type="radio" name="q46" id="q46d" value="D"><label for="q46d" class="option-label">D) Syphilis</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">47. Photosynthesis takes place inside which cell organelle?</p><div class="options space-y-2"><div><input type="radio" name="q47" id="q47a" value="A"><label for="q47a" class="option-label">A) Mitochondria</label></div><div><input type="radio" name="q47" id="q47b" value="B"><label for="q47b" class="option-label">B) Ribosomes</label></div><div><input type="radio" name="q47" id="q47c" value="C"><label for="q47c" class="option-label">C) Chloroplast</label></div><div><input type="radio" name="q47" id="q47d" value="D"><label for="q47d" class="option-label">D) Nucleus</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">48. During inhalation, the diaphragm:</p><div class="options space-y-2"><div><input type="radio" name="q48" id="q48a" value="A"><label for="q48a" class="option-label">A) Relaxes and moves up</label></div><div><input type="radio" name="q48" id="q48b" value="B"><label for="q48b" class="option-label">B) Contracts and flattens</label></div><div><input type="radio" name="q48" id="q48c" value="C"><label for="q48c" class="option-label">C) Does not move</label></div><div><input type="radio" name="q48" id="q48d" value="D"><label for="q48d" class="option-label">D) Contracts and moves up</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">49. The main function of xylem tissue in plants is:</p><div class="options space-y-2"><div><input type="radio" name="q49" id="q49a" value="A"><label for="q49a" class="option-label">A) Transport of food</label></div><div><input type="radio" name="q49" id="q49b" value="B"><label for="q49b" class="option-label">B) Transport of water and minerals</label></div><div><input type="radio" name="q49" id="q49c" value="C"><label for="q49c" class="option-label">C) Photosynthesis</label></div><div><input type="radio" name="q49" id="q49d" value="D"><label for="q49d" class="option-label">D) Support for the plant</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="C"><p class="font-semibold text-gray-800 mb-3">50. Who is known as the Father of Genetics?</p><div class="options space-y-2"><div><input type="radio" name="q50" id="q50a" value="A"><label for="q50a" class="option-label">A) Charles Darwin</label></div><div><input type="radio" name="q50" id="q50b" value="B"><label for="q50b" class="option-label">B) Robert Hooke</label></div><div><input type="radio" name="q50" id="q50c" value="C"><label for="q50c" class="option-label">C) Gregor Mendel</label></div><div><input type="radio" name="q50" id="q50d" value="D"><label for="q50d" class="option-label">D) Louis Pasteur</label></div></div></div>
+                    <div class="question-container p-4 rounded-lg" data-correct-answer="B"><p class="font-semibold text-gray-800 mb-3">51. The ozone layer protects us from harmful:</p><div class="options space-y-2"><div><input type="radio" name="q51" id="q51a" value="A"><label for="q51a" class="option-label">A) Infrared radiation</label></div><div><input type="radio" name="q51" id="q51b" value="B"><label for="q51b" class="option-label">B) Ultraviolet radiation</label></div><div><input type="radio" name="q51" id="q51c" value="C"><label for="q51c" class="option-label">C) X-rays</label></div><div><input type="radio" name="q51" id="q51d" value="D"><label for="q51d" class="option-label">D) Gamma rays</label></div></div></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="mt-8 text-center">
+            <button id="submit-btn" class="bg-indigo-600 text-white font-bold text-lg px-8 py-4 rounded-xl hover:bg-indigo-700 transition duration-300 shadow-lg">
+                Submit Quiz
+            </button>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Edural Classes. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const submitButton = document.getElementById('submit-btn');
+            const quizContainer = document.getElementById('quiz-container');
+            const resultsContainer = document.getElementById('results-container');
+            const scoreEl = document.getElementById('score');
+            const totalQuestionsEl = document.getElementById('total-questions');
+            const attemptedEl = document.getElementById('attempted');
+
+            submitButton.addEventListener('click', () => {
+                const questions = quizContainer.querySelectorAll('.question-container');
+                let score = 0;
+                let attempted = 0;
+                
+                // Disable all radio inputs to prevent changes after submission
+                const allRadios = quizContainer.querySelectorAll('input[type="radio"]');
+                allRadios.forEach(radio => {
+                    radio.disabled = true;
+                });
+
+                questions.forEach(question => {
+                    const correctAnswer = question.dataset.correctAnswer;
+                    const selectedOption = question.querySelector('input[name]:checked');
+                    
+                    if (selectedOption) {
+                        attempted++;
+                        const userAnswer = selectedOption.value;
+                        const userLabel = selectedOption.nextElementSibling;
+
+                        if (userAnswer === correctAnswer) {
+                            score++;
+                            userLabel.classList.add('correct');
+                        } else {
+                            userLabel.classList.add('incorrect');
+                            // Also highlight the correct answer
+                            const correctRadio = question.querySelector(`input[value="${correctAnswer}"]`);
+                            if (correctRadio) {
+                                correctRadio.nextElementSibling.classList.add('correct');
+                            }
+                        }
+                    } else {
+                        // If no answer was selected, still highlight the correct one
+                        const correctRadio = question.querySelector(`input[value="${correctAnswer}"]`);
+                        if (correctRadio) {
+                           correctRadio.nextElementSibling.classList.add('correct');
+                        }
+                    }
+                });
+
+                // Display results
+                scoreEl.textContent = score;
+                totalQuestionsEl.textContent = questions.length;
+                attemptedEl.textContent = attempted;
+                resultsContainer.classList.remove('hidden');
+                
+                // Disable submit button and change text
+                submitButton.disabled = true;
+                submitButton.textContent = 'Quiz Submitted!';
+                submitButton.classList.remove('bg-indigo-600', 'hover:bg-indigo-700');
+                submitButton.classList.add('bg-gray-400', 'cursor-not-allowed');
+
+                // Scroll to the results
+                resultsContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+    </script>
+
+</body>
+</html>
